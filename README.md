@@ -1,16 +1,47 @@
-# React + Vite
+# 💰 PulseLedger — Expense Tracker
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A clean, animated expense tracking dashboard built with React and Tailwind CSS. No backend — pure client-side state management, built to practice component architecture, derived state, and interactive data visualization in React.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Add expenses with title, amount, and category
+- Delete any expense instantly with smooth transitions
+- Live running total
+- Category-wise spend breakdown with animated progress bars
+- Interactive donut chart visualizing spend distribution
+- Subtle animated background with drifting gradient orbs
+- Responsive, professional dashboard-style UI
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React** (functional components + Hooks: `useState`)
+- **Tailwind CSS** for styling and animation
+- **SVG** for the custom donut chart
+- No external state library — pure `useState` and array methods (`map`, `filter`, `reduce`)
 
-## Expanding the Oxlint configuration
+## Concepts Practiced
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Controlled form inputs
+- Derived state (totals computed from the expense list, not stored separately)
+- List rendering with `.map()` and unique `key` props
+- Conditional rendering
+- Component-level state management
+- Custom SVG data visualization
+- CSS keyframe animations
+
+## How to Run
+
+```bash
+npm install
+npm run dev
+```
+
+## Possible Next Steps
+
+- Persist expenses with localStorage or a backend (FastAPI/MongoDB)
+- Add date filtering and monthly view
+- Add a bar/line chart for spend trends over time
+
+## Author
+
+Mansi Basutkar — [GitHub](https://github.com/MansiBasutkar16) · [LinkedIn](https://linkedin.com/in/mansibasutkar)
